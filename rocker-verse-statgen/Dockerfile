@@ -27,12 +27,12 @@ RUN apt-get update && \
     apt-get clean && \
     rm -rf /var/lib/apt/lists/*
 
-RUN wget https://s3.amazonaws.com/plink1-assets/plink_linux_x86_64_20260927.zip -O /tmp/plink1.9.zip && \
+RUN wget "https://github.com/chrchang/plink-ng/releases/download/v1.9.1/plink_linux_x86_64.zip" -O /tmp/plink1.9.zip && \
     unzip /tmp/plink1.9.zip -d /tmp/plink1.9 && \
     mv /tmp/plink1.9/plink /usr/bin/plink && \
     chmod +x /usr/bin/plink && \
     rm -rf /tmp/plink1.9 /tmp/plink1.9.zip && \
-    wget https://s3.amazonaws.com/plink2-assets/plink2_linux_x86_64_20261015.zip -O /tmp/plink2.zip && \
+    wget "https://github.com/chrchang/plink-ng/releases/download/v2.0.0-b.1.5/plink2_linux_avx2.zip" -O /tmp/plink2.zip && \
     unzip /tmp/plink2.zip -d /tmp/plink2 && \
     mv /tmp/plink2/plink2 /usr/bin/plink2 && \
     chmod +x /usr/bin/plink2 && \
