@@ -19,6 +19,7 @@ RUN apt-get update && \
     libldap2-dev \
     libssh2-1-dev \
     libhdf5-dev \
+    openssh-server \
     unzip \
     wget \
     gwama \
